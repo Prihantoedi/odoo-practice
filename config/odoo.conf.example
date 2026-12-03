@@ -1,0 +1,16 @@
+[options]
+
+; Master password untuk database management
+admin_passwd = local_master_password_123
+
+; Lokasi standard addons dan custom addons
+addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/extra-addons
+
+; Koneksi PostgreSQL
+db_host = db
+db_port = 5432
+db_user = odoo
+db_password = CHANGE_ME
+
+; Development mode
+dev = all
